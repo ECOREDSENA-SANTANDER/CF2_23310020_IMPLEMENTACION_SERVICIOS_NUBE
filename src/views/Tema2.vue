@@ -104,9 +104,9 @@
         table
           thead
             tr
-              th.text-white Característica
-              th.text-white IP privada (interna)
-              th.text-white IP pública
+              th Característica
+              th IP privada (interna)
+              th IP pública
           tbody
             tr
               td Alcance.

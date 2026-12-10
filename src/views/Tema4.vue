@@ -36,15 +36,15 @@
                 th Ejemplo
             tbody
               tr
-                td.fw-bold Volumen.
+                td Volumen.
                 td Grandes cantidades de información.
                 td Millones de registros académicos o transacciones comerciales.
               tr
-                td.fw-bold Velocidad.
+                td Velocidad.
                 td Datos que se generan y procesan continuamente.
                 td Interacciones en redes sociales o compras en línea.
               tr
-                td.fw-bold Variedad.
+                td Variedad.
                 td Diferentes tipos de datos.
                 td Textos, imágenes, videos, audios y registros de sensores.
       .col-lg-4.d-none.d-lg-block(data-aos='fade-left')
@@ -110,7 +110,7 @@
         :style="{'background-image': `url(${require_src('@/assets/curso/temas/t4/5.png')})`}"
       )
       .bloque-texto-g__texto.p-4.py-lg-5
-        p.mb-0 #[b Por ejemplo.]#[br]Una institución educativa puede almacenar en un #[em data lake] todos los registros históricos de acceso a plataformas virtuales, resultados académicos, encuestas y actividades realizadas por los aprendices. Posteriormente, los datos más importantes se organizan en un #[em data warehouse] para generar informes sobre rendimiento académico, permanencia estudiantil o efectividad de las estrategias pedagógicas.
+        p.mb-0 #[b Por ejemplo:] una institución educativa puede almacenar en un #[em data lake] todos los registros históricos de acceso a plataformas virtuales, resultados académicos, encuestas y actividades realizadas por los aprendices. Posteriormente, los datos más importantes se organizan en un #[em data warehouse] para generar informes sobre rendimiento académico, permanencia estudiantil o efectividad de las estrategias pedagógicas.
     
     p Gracias a estos servicios, los directivos pueden consultar indicadores y tableros de control en cuestión de segundos, transformando grandes volúmenes de información en conocimiento útil para la toma de decisiones.
 

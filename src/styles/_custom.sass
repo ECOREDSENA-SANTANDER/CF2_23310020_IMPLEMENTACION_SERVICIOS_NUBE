@@ -158,7 +158,7 @@ figcaption
 .arrow-steps4
   padding-top: 40px
   .step-item
-    position: relative // ya NO lleva clip-path aquí
+    position: relative 
     min-height: 80px
     display: flex
     align-items: center
@@ -186,6 +186,14 @@ figcaption
     width: 70px
     height: 70px
     z-index: 2
+  @media (max-width: $bp-max-xs)
+    .step-item 
+      .step-bg 
+        $notch: 10px
+        clip-path: polygon(0% 0%, calc(100% - #{$notch}) 0%, 100% 50%, calc(100% - #{$notch}) 100%, 0% 100%, #{$notch} 50%)
+      h5 
+        font-size: 0.98em
+
 
 
 .w-75x
@@ -193,6 +201,8 @@ figcaption
 .tabla-a.color-acento-contenido
   thead
     background-color: #E5EEEF
+    th
+      text-align: left
   &.tabl2
     thead
       background-color: $color-acento-contenido

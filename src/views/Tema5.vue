@@ -25,7 +25,7 @@
         img(src='@/assets/curso/temas/t5/2.png', alt='')
       .col-lg-7(data-aos='fade-left')
         p El primer paso consiste en recopilar la información generada por los diferentes sistemas de una organización. Los datos pueden provenir de múltiples fuentes, como bases de datos, aplicaciones web, plataformas educativas, sistemas empresariales, dispositivos móviles o sensores conectados a internet.
-        p Por ejemplo, una institución educativa puede generar información relacionada con accesos a la plataforma virtual, calificaciones, participación en foros, actividades académicas y encuestas de satisfacción. Cada uno de estos sistemas almacena información de forma independiente, por lo que es necesario reunirla en un repositorio centralizado para facilitar su análisis.
+        p #[b Por ejemplo:] una institución educativa puede generar información relacionada con accesos a la plataforma virtual, calificaciones, participación en foros, actividades académicas y encuestas de satisfacción. Cada uno de estos sistemas almacena información de forma independiente, por lo que es necesario reunirla en un repositorio centralizado para facilitar su análisis.
     
     p En las arquitecturas modernas de nube, este proceso suele seguir el modelo ELT (Extracción, Carga y Transformación). En este enfoque, los datos se recopilan y almacenan inicialmente en su formato original dentro de un #[em data lake]. Posteriormente, son transformados y preparados para su análisis.
     
@@ -125,7 +125,7 @@
       .col-lg-5(data-aos='fade-left')
         .bg-color-4.tarjeta.p-4
           img.mb-3.d-none.d-lg-block(src='@/assets/curso/temas/t5/5.png', alt='')
-          p.mb-0 #[b Por ejemplo.] Una institución educativa puede encontrar que el mismo programa de formación aparece registrado con nombres diferentes en distintos sistemas. Durante la transformación, estos registros se unifican para garantizar que los análisis posteriores sean precisos.
+          p.mb-0 #[b Por ejemplo:] Una institución educativa puede encontrar que el mismo programa de formación aparece registrado con nombres diferentes en distintos sistemas. Durante la transformación, estos registros se unifican para garantizar que los análisis posteriores sean precisos.
     
     p Una vez completada la limpieza y organización de la información, los datos transformados se almacenan en un #[em data warehouse], donde quedan disponibles para la generación de informes, indicadores y tableros de control.
     p.mb-4 El proceso completo puede representarse de la siguiente manera:
@@ -162,13 +162,14 @@
       img(src='@/assets/curso/temas/t5/7.png', alt='')
       .bg-color-1.p-4
         .tarjeta.bg-white.p-4
-          TarjetaAudio.color-acento-botones.mb-3(
-          texto="De los datos a la inteligencia: el poder de big data y la IA en la nube."
-          :audio="require_src('@//assets/curso/temas/t5/CF2_23310020_Podcast.mp3')")
-          .indicador--click(v-if="mostrarIndicadorTarjetaAudio")
           .row.justify-content-center
             .col-11
-              p.mb-0 Este es un recurso complementario que aborda cómo las organizaciones transforman grandes volúmenes de datos en información estratégica mediante tecnologías de #[em big data], #[em machine learning] e inteligencia artificial. A lo largo de este espacio se explica el papel de estas herramientas en la automatización de procesos, la generación de predicciones y el fortalecimiento de la toma de decisiones, resaltando su contribución a la innovación, la eficiencia operativa y la transformación digital de las organizaciones.
+              p Este es un recurso complementario que aborda cómo las organizaciones transforman grandes volúmenes de datos en información estratégica mediante tecnologías de #[em big data], #[em machine learning] e inteligencia artificial. A lo largo de este espacio se explica el papel de estas herramientas en la automatización de procesos, la generación de predicciones y el fortalecimiento de la toma de decisiones, resaltando su contribución a la innovación, la eficiencia operativa y la transformación digital de las organizaciones.
+          TarjetaAudio.color-acento-botones.mb-3(
+          texto="De los datos a la inteligencia: el poder de <em>big data</em> y la IA en la nube."
+          :audio="require_src('@//assets/curso/temas/t5/CF2_23310020_Podcast.mp3')")
+          .indicador--click(v-if="mostrarIndicadorTarjetaAudio")
+          
 
 
 

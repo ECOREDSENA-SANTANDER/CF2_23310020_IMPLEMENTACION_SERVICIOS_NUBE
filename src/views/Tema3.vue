@@ -90,7 +90,7 @@
             p Cuando una organización necesita que un servidor sea accesible desde internet, debe ubicarlo en una subred pública; para que esto sea posible, la tabla de enrutamiento debe incluir una ruta que dirija el tráfico externo hacia una puerta de enlace a internet (Internet Gateway).
             p Puede imaginarse el Internet Gateway como la puerta principal de un edificio. Aunque una oficina tenga dirección y esté preparada para recibir visitantes, nadie podrá entrar o salir si el edificio no tiene una puerta conectada con el exterior.
             .bg-color-4.p-4.mb-4
-              p.mb-0 #[b Por ejemplo.] Un servidor web que aloja una tienda virtual necesita que los clientes puedan acceder a ella desde cualquier lugar. Para lograrlo, la subred donde se encuentra el servidor debe disponer de una ruta hacia el Internet Gateway.
+              p.mb-0 #[b Por ejemplo:] un servidor web que aloja una tienda virtual necesita que los clientes puedan acceder a ella desde cualquier lugar. Para lograrlo, la subred donde se encuentra el servidor debe disponer de una ruta hacia el Internet Gateway.
       .py-3.py-md-4(titulo="Subredes privadas y NAT Gateway")
         .row.justify-content-center.align-items-center
           .col-md-6.col-lg-5.col-9.mb-4.mb-lg-0
@@ -131,7 +131,7 @@
         img(src='@/assets/curso/temas/t3/10.png', alt='')
     
     p Gracias a esta configuración, los recursos internos pueden acceder a servicios externos cuando lo necesitan, manteniendo al mismo tiempo la protección frente a conexiones no autorizadas provenientes de internet.
-    p Por todo lo expuesto, las tablas de enrutamiento, los Internet Gateway y los NAT Gateway trabajan conjuntamente para controlar cómo circula la información dentro y fuera de la infraestructura. Esta combinación permite equilibrar conectividad y seguridad, garantizando que cada recurso tenga acceso únicamente a las comunicaciones que requiere para cumplir su función
+    p Por todo lo expuesto, las tablas de enrutamiento, los Internet Gateway y los NAT Gateway trabajan conjuntamente para controlar cómo circula la información dentro y fuera de la infraestructura. Esta combinación permite equilibrar conectividad y seguridad, garantizando que cada recurso tenga acceso únicamente a las comunicaciones que requiere para cumplir su función.
 
 
     Separador
@@ -151,7 +151,7 @@
     .row.justify-content-center.mb-4(data-aos='fade')
       .col-lg-8
         .cajon.color-acento-contenido.bg-color-5.p-4
-          p.mb-0 Por ejemplo. Cuando cientos o miles de estudiantes acceden simultáneamente a una plataforma de formación virtual, todas las solicitudes llegan inicialmente al balanceador de cargas. Este analiza el estado y la capacidad de los servidores disponibles y dirige cada solicitud hacia el recurso que tenga mayor disponibilidad en ese momento.
+          p.mb-0 #[b Por ejemplo:] cuando cientos o miles de estudiantes acceden simultáneamente a una plataforma de formación virtual, todas las solicitudes llegan inicialmente al balanceador de cargas. Este analiza el estado y la capacidad de los servidores disponibles y dirige cada solicitud hacia el recurso que tenga mayor disponibilidad en ese momento.
     
     .row.justify-content-center.align-items-center.mb-4
       .col-lg-1.d-none.d-lg-block(data-aos='fade-right')
@@ -159,7 +159,7 @@
       .col-lg-11(data-aos='fade-left')
         p Además de distribuir el tráfico, el balanceador supervisa continuamente el estado de los servidores. Si detecta que uno de ellos presenta fallas o deja de responder, deja de enviarle solicitudes y redirige automáticamente el tráfico hacia los servidores que continúan operando. De esta manera, los usuarios pueden seguir utilizando el servicio sin interrupciones perceptibles.
     
-    p.mb-4 La siguiente tabla expone las principales funciones y beneficios del balanceo de cargas en entornos de nube
+    p.mb-4 La siguiente tabla expone las principales funciones y beneficios del balanceo de cargas en entornos de nube:
 
     .mb-4(data-aos='fade-down')
       .titulo-sexto.color-acento-contenido.mb-3
@@ -199,7 +199,7 @@
         :style="{'background-image': `url(${require_src('@/assets/curso/temas/t3/14.png')})`}"
       )
       .bloque-texto-g__texto.p-4
-        p.mb-0 En proyectos que requieren altos niveles de calidad y continuidad operativa, el balanceador de cargas también facilita la implementación de nuevas versiones de una aplicación mediante estrategias como los despliegues #[em blue/green]. En este enfoque, una nueva versión del sistema recibe inicialmente una pequeña parte del tráfico mientras la versión actual continúa atendiendo la mayoría de los usuarios. Si las pruebas son satisfactorias, el balanceador redirige progresivamente todo el tráfico hacia la nueva versión. Esto permite realizar actualizaciones con un impacto mínimo sobre los usuarios y reduce significativamente los riesgos asociados a los cambios en producción
+        p.mb-0 En proyectos que requieren altos niveles de calidad y continuidad operativa, el balanceador de cargas también facilita la implementación de nuevas versiones de una aplicación mediante estrategias como los despliegues #[em blue/green]. En este enfoque, una nueva versión del sistema recibe inicialmente una pequeña parte del tráfico mientras la versión actual continúa atendiendo la mayoría de los usuarios. Si las pruebas son satisfactorias, el balanceador redirige progresivamente todo el tráfico hacia la nueva versión. Esto permite realizar actualizaciones con un impacto mínimo sobre los usuarios y reduce significativamente los riesgos asociados a los cambios en producción.
     
 
     Separador
@@ -237,22 +237,22 @@
                 th Función
             tbody
               tr
-                td.fw-bold Usuario.
+                td Usuario.
                 td Identidad asociada a una persona que accede a los recursos.
               tr
-                td.fw-bold Rol.
+                td Rol.
                 td Conjunto de permisos asignados temporalmente a usuarios o servicios.
               tr
-                td.fw-bold Política.
+                td Política.
                 td Documento que define las acciones permitidas o denegadas sobre los recursos.
               tr
-                td.fw-bold Autenticación.
+                td Autenticación.
                 td Proceso para verificar la identidad de quien solicita acceso.
               tr
-                td.fw-bold Autorización.
+                td Autorización.
                 td Proceso para determinar qué acciones puede realizar un usuario o servicio.
               tr
-                td.fw-bold Permisos.
+                td Permisos.
                 td Acciones específicas que pueden ejecutarse sobre un recurso.
       .col-lg-4.d-none.d-lg-block(data-aos='fade-left')
         img(src='@/assets/curso/temas/t3/17.png', alt='')
@@ -302,7 +302,7 @@
         
     p.mb-5 La integración entre IAM y la automatización permite que las organizaciones administren infraestructuras seguras, consistentes y escalables. Gracias a este enfoque, las configuraciones pueden desplegarse en minutos, reducir errores humanos y garantizar que los controles de seguridad se apliquen de forma uniforme en todos los recursos de la nube.
 
-    p Le invitamos a explorar el video :
+    p Le invitamos a explorar el video:
 
     h5 ¿Cómo se protege una aplicación en la nube desde Internet hasta la base de datos?
 

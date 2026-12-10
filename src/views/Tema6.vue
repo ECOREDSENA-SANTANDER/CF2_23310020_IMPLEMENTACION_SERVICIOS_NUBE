@@ -28,27 +28,27 @@
         img(src='@/assets/curso/temas/t6/2.svg', alt='')
       .col-lg-4
         img.mb-5.w-75x.d-none.d-lg-block(src='@/assets/curso/temas/t6/3.svg', alt='')
-        p.mb-0 #[b Por ejemplo.] Una plataforma educativa puede analizar el comportamiento de los estudiantes para identificar quiénes presentan riesgo de deserción. En lugar de programar manualmente todas las reglas posibles, el sistema aprende a partir de los datos históricos y detecta patrones que ayudan a realizar predicciones
+        p.mb-0 #[b Por ejemplo:] Una plataforma educativa puede analizar el comportamiento de los estudiantes para identificar quiénes presentan riesgo de deserción. En lugar de programar manualmente todas las reglas posibles, el sistema aprende a partir de los datos históricos y detecta patrones que ayudan a realizar predicciones
     
     p.mb-4 El funcionamiento general puede resumirse de la siguiente manera:
 
     .row.justify-content-center.arrow-steps4.mb-4(data-aos='fade')
-      .col-lg-3.col-md-6.px-lg-0.mb-5.mb-lg-0
+      .col-xl-3.col-lg-5.col-md-6.px-lg-0.mb-5.mb-xl-0
         .step-item
           .step-bg
           img.step-icon(src='@/assets/curso/temas/t6/tarj-1.svg', alt='')
           h5.text-white.mb-0.pt-3 Datos
-      .col-lg-3.col-md-6.px-lg-0.mb-5.mb-lg-0
+      .col-xl-3.col-lg-5.col-md-6.px-lg-0.mb-5.mb-xl-0
         .step-item.step-item--2
           .step-bg
           img.step-icon(src='@/assets/curso/temas/t6/tarj-2.svg', alt='')
           h5.mb-0.pt-3 Entrenamiento del modelo
-      .col-lg-3.col-md-6.px-lg-0.mb-5.mb-lg-0
+      .col-xl-3.col-lg-5.col-md-6.px-lg-0.mb-5.mb-xl-0
         .step-item
           .step-bg
           img.step-icon(src='@/assets/curso/temas/t6/tarj-3.svg', alt='')
           h5.text-white.mb-0.pt-3 Modelo entrenado
-      .col-lg-3.col-md-6.px-lg-0.mb-5.mb-lg-0
+      .col-xl-3.col-lg-5.col-md-6.px-lg-0.mb-5.mb-xl-0
         .step-item.step-item--2
           .step-bg
           img.step-icon(src='@/assets/curso/temas/t6/tarj-4.svg', alt='')
@@ -158,7 +158,7 @@
         img(src='@/assets/curso/temas/t6/5.png', alt='')
       .col-lg-8(data-aos='fade-left')
         .bg-color-6.bg-complr-8.p-4.mb-4
-          p.mb-0 #[b Por ejemplo.] #[br]Una institución educativa puede integrar diferentes servicios de inteligencia artificial en su plataforma virtual. Un servicio de visión artificial puede apoyar procesos de validación de identidad durante evaluaciones en línea; una herramienta de procesamiento de lenguaje natural puede analizar comentarios de los estudiantes para identificar temas que requieren refuerzo académico; y un chatbot puede responder consultas frecuentes sobre matrículas, horarios o actividades formativas.
+          p.mb-0 #[b Por ejemplo:] una institución educativa puede integrar diferentes servicios de inteligencia artificial en su plataforma virtual. Un servicio de visión artificial puede apoyar procesos de validación de identidad durante evaluaciones en línea; una herramienta de procesamiento de lenguaje natural puede analizar comentarios de los estudiantes para identificar temas que requieren refuerzo académico; y un chatbot puede responder consultas frecuentes sobre matrículas, horarios o actividades formativas.
         p Estos servicios permiten mejorar la experiencia de los usuarios, automatizar tareas repetitivas y apoyar la toma de decisiones basada en datos. De esta manera, la combinación de redes seguras, procesamiento de datos masivos e inteligencia artificial convierte a la nube en una plataforma capaz de impulsar procesos de innovación en diferentes sectores productivos.
     
     .bloque-texto-g.bloque-texto-g--inverso.color-acento-contenido.p-3.p-sm-4.p-md-5.mb-4
