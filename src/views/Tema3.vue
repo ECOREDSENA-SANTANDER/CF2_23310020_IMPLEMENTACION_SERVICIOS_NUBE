@@ -219,7 +219,7 @@
         .titulo-sexto.color-acento-contenido.mb-3
           h5 Figura 1.
           span Funcionamiento básico  de IAM
-        img(src='@/assets/curso/temas/t3/16.svg', alt='El proceso representa el flujo de control de acceso en un entorno de nube. Un usuario o servicio solicita acceso a un recurso, la plataforma IAM valida su identidad y permisos, y posteriormente determina si puede interactuar con elementos como redes virtuales (VPC), servidores, bases de datos, servicios de almacenamiento y balanceadores de carga. Este mecanismo garantiza que cada recurso sea utilizado únicamente por entidades autorizadas conforme a las políticas de seguridad definidas.')
+        img(src='@/assets/curso/temas/t3/16.svg', alt='Proceso de IAM que autentica y autoriza al usuario o servicio, verifica sus permisos y controla el acceso a los recursos en la nube.')
     
     p En este proceso, IAM verifica primero la identidad del usuario o servicio y posteriormente determina si posee los permisos necesarios para acceder al recurso solicitado.
     p Por ejemplo, un servidor web puede tener autorización para almacenar registros de auditoría en un servicio de almacenamiento, pero no para modificar bases de datos o eliminar archivos críticos.

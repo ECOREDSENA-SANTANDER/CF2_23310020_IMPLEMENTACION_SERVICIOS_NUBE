@@ -8,7 +8,7 @@
     .row.justify-content-center
       .col-lg-12.mb-5.p-4
         figure
-          img(src="@/assets/curso/sintesis.svg", alt="La síntesis organiza los principales componentes necesarios para implementar soluciones seguras e inteligentes en la nube. Inicia con los fundamentos de las arquitecturas de nube, la segmentación de redes y el direccionamiento del tráfico. Posteriormente, incorpora mecanismos de protección, disponibilidad y control de accesos mediante firewalls, balanceadores de carga, gestión de identidades y automatización. Sobre esta infraestructura se desarrolla el procesamiento de datos masivos, abordando el almacenamiento escalable, el ciclo de vida del dato y los procesos de transformación y calidad de la información. Finalmente, integra servicios de inteligencia artificial y machine learning, incluyendo el entrenamiento de modelos, plataformas administradas y APIs cognitivas para tareas como procesamiento de lenguaje natural y análisis de contenido multimedia, consolidando una arquitectura orientada a la seguridad, el análisis de datos y la innovación tecnológica.")
+          img(src="@/assets/curso/sintesis.svg", alt="Redes y servicios avanzados en la nube: arquitecturas seguras, protección y control de accesos, big data, inteligencia artificial y machine learning.")
       .col-auto
         a.anexo.mb-5(:href="obtenerLink('/downloads/Sintesis.pdf')" target="_blank")
           .anexo__icono

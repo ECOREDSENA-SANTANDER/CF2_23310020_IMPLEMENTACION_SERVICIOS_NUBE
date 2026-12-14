@@ -158,14 +158,13 @@
 
     p Le invitamos a acceder al pódcast:
 
+    p Este es un recurso complementario que aborda cómo las organizaciones transforman grandes volúmenes de datos en información estratégica mediante tecnologías de big data, machine learning e inteligencia artificial. A lo largo de este espacio se explica el papel de estas herramientas en la automatización de procesos, la generación de predicciones y el fortalecimiento de la toma de decisiones, resaltando su contribución a la innovación, la eficiencia operativa y la transformación digital de las organizaciones.
+
     .mb-4(data-aos='fade-down')
       img(src='@/assets/curso/temas/t5/7.png', alt='')
       .bg-color-1.p-4
         .tarjeta.bg-white.p-4
-          .row.justify-content-center
-            .col-11
-              p Este es un recurso complementario que aborda cómo las organizaciones transforman grandes volúmenes de datos en información estratégica mediante tecnologías de #[em big data], #[em machine learning] e inteligencia artificial. A lo largo de este espacio se explica el papel de estas herramientas en la automatización de procesos, la generación de predicciones y el fortalecimiento de la toma de decisiones, resaltando su contribución a la innovación, la eficiencia operativa y la transformación digital de las organizaciones.
-          TarjetaAudio.color-acento-botones.mb-3(
+          TarjetaAudio.color-acento-botones(
           texto="De los datos a la inteligencia: el poder de <em>big data</em> y la IA en la nube."
           :audio="require_src('@//assets/curso/temas/t5/CF2_23310020_Podcast.mp3')")
           .indicador--click(v-if="mostrarIndicadorTarjetaAudio")
