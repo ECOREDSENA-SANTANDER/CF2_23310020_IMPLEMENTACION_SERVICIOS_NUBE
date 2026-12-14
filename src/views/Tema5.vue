@@ -125,7 +125,7 @@
       .col-lg-5(data-aos='fade-left')
         .bg-color-4.tarjeta.p-4
           img.mb-3.d-none.d-lg-block(src='@/assets/curso/temas/t5/5.png', alt='')
-          p.mb-0 #[b Por ejemplo:] Una institución educativa puede encontrar que el mismo programa de formación aparece registrado con nombres diferentes en distintos sistemas. Durante la transformación, estos registros se unifican para garantizar que los análisis posteriores sean precisos.
+          p.mb-0 #[b Por ejemplo:] una institución educativa puede encontrar que el mismo programa de formación aparece registrado con nombres diferentes en distintos sistemas. Durante la transformación, estos registros se unifican para garantizar que los análisis posteriores sean precisos.
     
     p Una vez completada la limpieza y organización de la información, los datos transformados se almacenan en un #[em data warehouse], donde quedan disponibles para la generación de informes, indicadores y tableros de control.
     p.mb-4 El proceso completo puede representarse de la siguiente manera:

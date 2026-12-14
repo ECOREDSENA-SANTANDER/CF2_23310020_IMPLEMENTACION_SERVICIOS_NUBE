@@ -28,7 +28,7 @@
         img(src='@/assets/curso/temas/t6/2.svg', alt='')
       .col-lg-4
         img.mb-5.w-75x.d-none.d-lg-block(src='@/assets/curso/temas/t6/3.svg', alt='')
-        p.mb-0 #[b Por ejemplo:] Una plataforma educativa puede analizar el comportamiento de los estudiantes para identificar quiénes presentan riesgo de deserción. En lugar de programar manualmente todas las reglas posibles, el sistema aprende a partir de los datos históricos y detecta patrones que ayudan a realizar predicciones
+        p.mb-0 #[b Por ejemplo:] una plataforma educativa puede analizar el comportamiento de los estudiantes para identificar quiénes presentan riesgo de deserción. En lugar de programar manualmente todas las reglas posibles, el sistema aprende a partir de los datos históricos y detecta patrones que ayudan a realizar predicciones
     
     p.mb-4 El funcionamiento general puede resumirse de la siguiente manera:
 
