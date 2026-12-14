@@ -31,7 +31,7 @@
               .col-md-11.mb-4.mb-md-0
                 p La nube pública utiliza infraestructura tecnológica perteneciente a proveedores especializados como Amazon Web Services (AWS), Microsoft Azure o Google Cloud. Los recursos son compartidos entre múltiples clientes, aunque cada organización opera de forma independiente y segura; su principal ventaja es la facilidad para aumentar o disminuir la capacidad de procesamiento y almacenamiento según la demanda, pagando únicamente por los recursos utilizados.
                 .bg-color-2.p-4
-                  p.mb-0 #[b Por ejemplo:] una empresa que administra un sitio web.	Puede alojarlo en una nube pública para atender incrementos temporales de visitantes sin necesidad de adquirir nuevos servidores físicos.
+                  p.mb-0 #[b Por ejemplo:] una empresa que administra un sitio web puede alojarlo en una nube pública para atender incrementos temporales de visitantes sin necesidad de adquirir nuevos servidores físicos.
             .row(titulo="Nube privada")
               .col-md-11.mb-4.mb-md-0
                 p La nube privada, por su parte, está destinada exclusivamente a una organización. Puede operar en instalaciones propias o en centros de datos administrados por terceros, pero siempre bajo un esquema de uso exclusivo. Este modelo ofrece un mayor control sobre la infraestructura, la información y las políticas de seguridad, por lo que suele utilizarse cuando existen requisitos estrictos de privacidad o cumplimiento normativo.
@@ -39,7 +39,7 @@
               .col-md-11.mb-4.mb-md-0
                 p La nube híbrida combina recursos de nube pública y nube privada para aprovechar las ventajas de ambos modelos. En este esquema, las aplicaciones o servicios que requieren flexibilidad y escalabilidad pueden ejecutarse en la nube pública, mientras que la información más sensible permanece protegida en la infraestructura privada de la organización.
                 .bg-color-2.p-4
-                  p.mb-0 #[b Por ejemplo:] una institución educativa: puede almacenar los historiales académicos de sus estudiantes en servidores propios por razones de seguridad y normatividad, mientras utiliza servicios de nube pública para alojar plataformas de aprendizaje virtual o sistemas de videoconferencia. Ambos entornos pueden comunicarse mediante conexiones seguras para funcionar como una única solución tecnológica.
+                  p.mb-0 #[b Por ejemplo:] una institución educativa puede almacenar los historiales académicos de sus estudiantes en servidores propios por razones de seguridad y normatividad, mientras utiliza servicios de nube pública para alojar plataformas de aprendizaje virtual o sistemas de videoconferencia. Ambos entornos pueden comunicarse mediante conexiones seguras para funcionar como una única solución tecnológica.
         .col-lg-4.d-none.d-lg-block(data-aos='fade-left')
           img(src='@/assets/curso/temas/t1/3.png', alt='')
     

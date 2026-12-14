@@ -116,7 +116,7 @@
               h5.mb-0 NAT Gateway 
           .col-lg-4.col-md-6.px-lg-0.mb-3.mb-lg-0
             .step-item
-              h5.text-white.mb-0 Base de datos
+              h5.text-white.mb-0 Internet
         .subt-2.mb-3
           img(src='@/assets/curso/temas/t3/9.svg', alt='')
           h3.mb-0.mx-3.text-white Mientras que la siguiente comunicación permanece bloqueada
@@ -218,8 +218,8 @@
       .col-lg-10
         .titulo-sexto.color-acento-contenido.mb-3
           h5 Figura 1.
-          span Funcionamiento básico  de IAM
-        img(src='@/assets/curso/temas/t3/16.svg', alt='Proceso de IAM que autentica y autoriza al usuario o servicio, verifica sus permisos y controla el acceso a los recursos en la nube.')
+          span Funcionamiento básico de IAM
+        img(src='@/assets/curso/temas/t3/fig1.svg', alt='Proceso de IAM que autentica y autoriza al usuario o servicio, verifica sus permisos y controla el acceso a los recursos en la nube.')
     
     p En este proceso, IAM verifica primero la identidad del usuario o servicio y posteriormente determina si posee los permisos necesarios para acceder al recurso solicitado.
     p Por ejemplo, un servidor web puede tener autorización para almacenar registros de auditoría en un servicio de almacenamiento, pero no para modificar bases de datos o eliminar archivos críticos.
