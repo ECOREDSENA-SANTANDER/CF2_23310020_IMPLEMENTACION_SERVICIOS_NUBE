@@ -231,7 +231,7 @@ export default {
         'sistema centralizado diseñado para el análisis e informes, que almacena datos históricos estructurados, filtrados y altamente optimizados para ejecutar consultas analíticas rápidas y complejas.',
     },
     {
-      termino: 'ELT (Extracción, Carga y Transformación)',
+      termino: 'ELT (extracción, carga y transformación)',
       significado:
         'proceso moderno de integración de datos donde la información se extrae de la fuente, se carga directamente en un <em>data lake</em> en la nube y, posteriormente, aprovecha el poder de cómputo gestionado para ser transformada.',
     },
@@ -241,7 +241,7 @@ export default {
         '<em>firewall</em> virtual con estado que opera a nivel de instancia (máquina virtual) en la nube, controlando estrictamente el tráfico entrante y saliente mediante reglas de permisión explícita.',
     },
     {
-      termino: 'IAM (Gestión de Identidades y Accesos)',
+      termino: 'IAM (gestión de identidades y accesos)',
       significado:
         'marco de políticas y tecnologías que garantiza que los usuarios y sistemas autorizados tengan el acceso adecuado a los recursos tecnológicos correctos, basándose en el principio de menor privilegio.',
     },
@@ -293,7 +293,7 @@ export default {
     {
       termino: 'Subred pública',
       significado:
-        'segmento lógico de una red virtual cuya tabla de enrutamiento dirige el tráfico externo a través de un Internet Gateway, permitiendo alojar recursos que deben ser accesibles desde el exterior, como servidores web.',
+        'segmento lógico de una red virtual cuya tabla de enrutamiento dirige el tráfico externo a través de un internet Gateway, permitiendo alojar recursos que deben ser accesibles desde el exterior, como servidores web.',
     },
     {
       termino: 'VPC (<em>Virtual Private Cloud</em>)',
@@ -379,12 +379,12 @@ export default {
           centro: 'Centro Agroturístico - Regional Santander',
         },
         {
-          nombre: 'Andrea Paola Botello De la Rosa ',
+          nombre: 'Andrea Paola Botello De la Rosa',
           cargo: 'Desarrolladora <em>full stack</em>',
           centro: 'Centro Agroturístico - Regional Santander',
         },
         {
-          nombre: 'Maria Alejandra Vera Briceño',
+          nombre: 'María Alejandra Vera Briceño',
           cargo: 'Animadora y productora audiovisual',
           centro: 'Centro Agroturístico - Regional Santander',
         },

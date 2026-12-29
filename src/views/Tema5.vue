@@ -27,7 +27,7 @@
         p El primer paso consiste en recopilar la información generada por los diferentes sistemas de una organización. Los datos pueden provenir de múltiples fuentes, como bases de datos, aplicaciones web, plataformas educativas, sistemas empresariales, dispositivos móviles o sensores conectados a internet.
         p #[b Por ejemplo:] una institución educativa puede generar información relacionada con accesos a la plataforma virtual, calificaciones, participación en foros, actividades académicas y encuestas de satisfacción. Cada uno de estos sistemas almacena información de forma independiente, por lo que es necesario reunirla en un repositorio centralizado para facilitar su análisis.
     
-    p En las arquitecturas modernas de nube, este proceso suele seguir el modelo ELT (Extracción, Carga y Transformación). En este enfoque, los datos se recopilan y almacenan inicialmente en su formato original dentro de un #[em data lake]. Posteriormente, son transformados y preparados para su análisis.
+    p En las arquitecturas modernas de nube, este proceso suele seguir el modelo ELT (extracción, carga y transformación). En este enfoque, los datos se recopilan y almacenan inicialmente en su formato original dentro de un #[em data lake]. Posteriormente, son transformados y preparados para su análisis.
     
     .row.justify-content-center.arrow-steps2.mb-5(data-aos='fade')
       .col-lg-3.col-md-6.px-lg-0.mb-3.mb-lg-0

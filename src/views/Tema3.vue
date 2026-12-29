@@ -210,7 +210,7 @@
       .col-lg-1.d-none.d-lg-block(data-aos='fade-right')
         img(src='@/assets/curso/temas/t3/15.svg', alt='')
       .col-lg-11(data-aos='fade-left')
-        p.mb-0 A medida que las infraestructuras en la nube crecen en tamaño y complejidad, administrar manualmente cada usuario, servidor, red o permiso se vuelve una tarea difícil y propensa a errores. Por esta razón, las organizaciones utilizan servicios de Gestión de Identidades y Accesos (IAM - Identity and Access Management), los cuales permiten controlar de forma centralizada quién puede acceder a los recursos y qué acciones puede realizar.
+        p.mb-0 A medida que las infraestructuras en la nube crecen en tamaño y complejidad, administrar manualmente cada usuario, servidor, red o permiso se vuelve una tarea difícil y propensa a errores. Por esta razón, las organizaciones utilizan servicios de gestión de identidades y accesos (IAM - Identity and Access Management), los cuales permiten controlar de forma centralizada quién puede acceder a los recursos y qué acciones puede realizar.
     
     p.mb-4 IAM funciona bajo el principio de otorgar únicamente los permisos necesarios para cumplir una función específica. De esta manera, se reduce el riesgo de accesos no autorizados y se fortalece la seguridad de la infraestructura.
    
@@ -228,7 +228,7 @@
       .col-lg-8(data-aos='fade-right')
         .titulo-sexto.color-acento-contenido.mb-3
           h5 Tabla 3.
-          span Componentes de la Gestión de Identidades y Accesos (IAM)
+          span Componentes de la gestión de identidades y accesos (IAM)
         .tabla-a.color-acento-contenido.tabl2
           table
             thead
